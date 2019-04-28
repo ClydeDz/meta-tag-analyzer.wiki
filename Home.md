@@ -13,7 +13,7 @@ An Azure DevOps task that generates a report after analysing the meta tags of ea
 - **Comprehensive and easy to read:** Simply download this report and email it to your marketing team (or any other non-technical team) to proof-read. 
 
 Meta Tag Analyzer Azure DevOps task will:   
-- Generate an Excel report after analysing the meta tags of all your pages. It will look  something like [this].(https://github.com/ClydeDz/meta-tag-analyzer/blob/master/Sample/meta-tag-analyzer-report.xlsx)
+- Generate an Excel report after analysing the meta tags of all your pages. It will look  something like [this](https://github.com/ClydeDz/meta-tag-analyzer/blob/master/Sample/meta-tag-analyzer-report.xlsx).
 - Log the analysis to the console too, so you get the same information from within the pipeline itself.     
  
 ## Usage
