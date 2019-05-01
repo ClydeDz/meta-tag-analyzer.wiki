@@ -1,0 +1,1 @@
+Meta Tag Analyzer (c) 2019 [Clyde D'Souza](https://clydedsouza.net)
