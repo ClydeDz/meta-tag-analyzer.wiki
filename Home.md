@@ -48,7 +48,7 @@ Since you cannot publish artifacts from your release definition, ensure you eith
 Refer to the detailed release notes found [here](https://github.com/ClydeDz/meta-tag-analyzer/releases).
 
 ## Support
-Please [create a new issue](https://github.com/ClydeDz/meta-tag-analyzer/issues) if you need to report an bug, need support with anything. Please leave a [feedback and rate this extension](https://marketplace.visualstudio.com/items?itemName=clydedsouza.meta-tag-analyzer&ssr=false#review-details). For other generic or private inquiries, please fill [this form](http://bit.ly/azuredevopsext-support).  
+Please [create a new issue](https://github.com/ClydeDz/meta-tag-analyzer/issues) if you need to report an bug or need technical assistance. Please leave a [feedback and rate this extension](https://marketplace.visualstudio.com/items?itemName=clydedsouza.meta-tag-analyzer&ssr=false#review-details). For other generic or private inquiries, please fill [this form](http://bit.ly/azuredevopsext-support).  
 
 ## Credits  
 Meta Tag Analyzer (c) 2019 [Clyde D'Souza](https://clydedsouza.net)  
