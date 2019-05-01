@@ -16,7 +16,9 @@ An Azure DevOps task that generates a report after analysing the meta tags of ea
 Meta Tag Analyzer Azure DevOps task will:   
 - Generate an Excel report after analysing the meta tags of all your pages ([Download sample report](https://github.com/ClydeDz/meta-tag-analyzer/blob/master/Sample/meta-tag-analyzer-report.xlsx)).
 - Log the analysis to the console too, so you get the same information from within the pipeline itself.     
- 
+  
+![Different visuals of using this task](https://raw.githubusercontent.com/ClydeDz/meta-tag-analyzer/master/Screenshots/screenshot-gif.gif)
+
 ## Usage
 ### Installing   
 Install Meta Tag Analyzer extension for your Azure DevOps pipeline from [this page](https://marketplace.visualstudio.com/items?itemName=clydedsouza.meta-tag-analyzer). Refer to Microsoft's [documentation page](https://docs.microsoft.com/en-us/azure/devops/marketplace/install-extension?view=azure-devops&viewFallbackFrom=tfs-2015) if you need help installing an extension, in general.  
@@ -37,12 +39,14 @@ Next, in your build or release task, click on *Add a new task* and search for *M
 
 ### Additional notes
 #### Downloading the report
-This task generate the report in the working directory but doesn't copy the file to the drop location. If you'd like the file to be included in the artifacts, ensure you explicitly include it.   
+This task generate the report in the working directory but doesn't copy the file to the drop location. If you'd like the file to be included in the artifacts, ensure you explicitly include it. The screenshot above shows an example of the *Copy Files* task and *Publish Build Artifacts* task is used to drop the Excel report into the drop location.
 
 #### What about adding it to the release definition?
 Since you cannot publish artifacts from your release definition, ensure you either:
 - Upload the generated report to an external file server, storage account or a web app's folder, or;   
 - Trigger a *'post release'* build from the release pipeline.   
+
+![Running a build after release](https://raw.githubusercontent.com/ClydeDz/meta-tag-analyzer/master/Screenshots/build-after-release.png)  
 
 ## Release notes   
 Refer to the detailed release notes found [here](https://github.com/ClydeDz/meta-tag-analyzer/releases).
